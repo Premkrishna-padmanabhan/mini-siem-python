@@ -1,0 +1,14 @@
+[
+    {
+        "type": "Brute Force",
+        "ip": "192.168.1.5",
+        "severity": "HIGH",
+        "mitre_technique": "T1110"
+    },
+    {
+        "type": "Admin Login",
+        "ip": "192.168.1.5",
+        "severity": "MEDIUM",
+        "mitre_technique": "T1078"
+    }
+]
